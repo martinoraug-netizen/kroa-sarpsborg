@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kroa i Sarpsborg - ekte smaker fra Norge og Middelhavet. Norsk og gresk mat, catering og selskapslokale i hjertet av Sarpsborg." />
+  <meta name="theme-color" content="#1a1410" />
+  <title>Kroa Sarpsborg - Norsk og gresk mat i hjertet av byen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== TOP BAR ====== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-item">St. Marie gate 76, Sarpsborg</span>
+      <span class="topbar-divider">•</span>
+      <a href="tel:+4797268355" class="topbar-item">97 26 83 55</a>
+      <span class="topbar-divider">•</span>
+      <span class="topbar-item topbar-rating">
+        <span class="stars">★★★★★</span> 4,8 på Google
+      </span>
+    </div>
+  </div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#hjem" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">Kroa<span class="logo-sub">Sarpsborg</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hjem">Hjem</a>
+        <a href="#meny">Meny</a>
+        <a href="#dagens">Dagens</a>
+        <a href="#catering">Catering</a>
+        <a href="#om-oss">Om oss</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <a href="#bestill" class="btn btn-primary btn-sm nav-cta">Bestill bord</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Meny">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hjem">
+    <div class="hero-bg" style="background-image: url('images/exterior-night.svg');"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <p class="eyebrow reveal">Sarpsborg • Siden mange år tilbake</p>
+      <h1 class="hero-title reveal">
+        Ekte smaker.<br />
+        <span class="accent">Servert med stolthet.</span>
+      </h1>
+      <p class="hero-lead reveal">
+        Velkommen til Kroa - her får du ekte smaker fra både Norge og Middelhavet,
+        laget med kjærlighet og servert med stolthet.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#meny" class="btn btn-primary">Se meny</a>
+        <a href="#bestill" class="btn btn-ghost">Bestill bord</a>
+      </div>
+
+      <div class="hero-meta reveal">
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">Åpningstid</span>
+          <span class="hero-meta-value">Man-Søn fra 11:00</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">Telefon</span>
+          <span class="hero-meta-value">97 26 83 55</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">Adresse</span>
+          <span class="hero-meta-value">St. Marie gate 76</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#intro" class="hero-scroll" aria-label="Bla ned">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ====== INTRO ====== -->
+  <section class="intro" id="intro">
+    <div class="container intro-grid">
+      <div class="intro-text reveal">
+        <p class="eyebrow">Velkommen inn</p>
+        <h2>Et sted hvor norsk hygge møter middelhavsvarme.</h2>
+        <p class="lead">
+          Hos Kroa kombinerer vi tradisjonell norsk mathåndverk med smakene fra
+          Middelhavet. Hver rett lages fra bunnen av råvarer vi tror på, og
+          serveres i et lokale som skal kjennes hjemmekoselig fra det øyeblikket
+          du kommer inn.
+        </p>
+        <div class="intro-stats">
+          <div>
+            <span class="stat-num">4,8</span>
+            <span class="stat-label">Google-vurdering</span>
+          </div>
+          <div>
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Retter på menyen</span>
+          </div>
+          <div>
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Hjemmelaget</span>
+          </div>
+        </div>
+      </div>
+      <div class="intro-image reveal">
+        <img src="images/owners.svg" alt="Kroa Sarpsborg" />
+        <div class="intro-image-tag">
+          <span>Familiedrevet</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DAGENS RETT ====== -->
+  <section class="dagens" id="dagens">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow light">Hver dag, ny favoritt</p>
+        <h2 class="light">Dagens rett</h2>
+        <p class="section-sub light">Tradisjonelle norske klassikere - en for hver dag i uka.</p>
+      </div>
+
+      <div class="dagens-grid">
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Mandag</span>
+          <h3>Flesk og duppe</h3>
+          <p class="dagens-desc">Saftig flesk med duppe og tilbehør.</p>
+          <span class="dagens-price">kr 165</span>
+        </article>
+
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Tirsdag</span>
+          <h3>Kjøttkaker</h3>
+          <p class="dagens-desc">Hjemmelagde kjøttkaker med tilbehør.</p>
+          <span class="dagens-price">kr 175</span>
+        </article>
+
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Onsdag</span>
+          <h3>Skinkestek</h3>
+          <p class="dagens-desc">Klassisk skinkestek med all tilbehør.</p>
+          <span class="dagens-price">kr 175</span>
+        </article>
+
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Torsdag</span>
+          <h3>Kyllingsnadder</h3>
+          <p class="dagens-desc">Mør kylling med smakfullt tilbehør.</p>
+          <span class="dagens-price">kr 199</span>
+        </article>
+
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Fredag</span>
+          <h3>Panert torsk</h3>
+          <p class="dagens-desc">Sprøstekt torsk med tilbehør.</p>
+          <span class="dagens-price">kr 169</span>
+        </article>
+
+        <article class="dagens-card reveal">
+          <span class="dagens-day">Søndag</span>
+          <h3>Kalvestek</h3>
+          <p class="dagens-desc">Mør kalvestek - en søndagsfavoritt.</p>
+          <span class="dagens-price">kr 199</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MENU ====== -->
+  <section class="menu" id="meny">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Menyen vår</p>
+        <h2>Smaker fra Norge og Middelhavet</h2>
+        <p class="section-sub">Et utvalg fra menyen. Vi tilpasser også gjerne ved allergier eller spesielle ønsker.</p>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="menu-tab is-active" data-tab="forretter">Forretter</button>
+        <button class="menu-tab" data-tab="fisk">Fiskeretter</button>
+        <button class="menu-tab" data-tab="greske">Greske retter</button>
+        <button class="menu-tab" data-tab="norske">Norske retter</button>
+        <button class="menu-tab" data-tab="barn">Barnemeny</button>
+        <button class="menu-tab" data-tab="dessert">Dessert</button>
+        <button class="menu-tab" data-tab="drikke">Drikke</button>
+      </div>
+
+      <!-- Forretter -->
+      <div class="menu-panel is-active" data-panel="forretter">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Kyllingsalat</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 175</span>
+            </div>
+            <p class="menu-desc">Frisk salat med saftig kyllingfilet og husets dressing.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Røkelaks med brød</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 195</span>
+            </div>
+            <p class="menu-desc">Røkt laks servert med friskt brød, smør og garnityr.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Hvitløksbrød</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 95</span>
+            </div>
+            <p class="menu-desc">Sprøtt nybakt brød med hvitløkssmør.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Husets suppe</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 125</span>
+            </div>
+            <p class="menu-desc">Dagens suppe servert med brød.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Fiskeretter -->
+      <div class="menu-panel" data-panel="fisk">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Scampi à la Crème på spyd</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 240</span>
+            </div>
+            <p class="menu-desc">Grillet scampi på spyd i kremet saus, servert med ris og grønnsaker.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Stekt laksefilet</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 245</span>
+            </div>
+            <p class="menu-desc">Saftig stekt laks med kokte poteter, agurksalat og hvit saus.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Havets luksus</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 295</span>
+            </div>
+            <p class="menu-desc">Husets sjømatfat - en favoritt blant gjestene våre.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Panert torsk</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 195</span>
+            </div>
+            <p class="menu-desc">Sprøstekt torsk med remulade, sitron og tilbehør.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Greske retter -->
+      <div class="menu-panel" data-panel="greske">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Stifado</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 210</span>
+            </div>
+            <p class="menu-desc">Tradisjonell gresk gryterett med mørt kjøtt og krydder.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Souvlaki</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 220</span>
+            </div>
+            <p class="menu-desc">Grillede kjøttspyd marinert i olivenolje, sitron og urter.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head badge-host">
+              <h3>Pepperstek Flambert <span class="badge">Anbefales</span></h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 290</span>
+            </div>
+            <p class="menu-desc">Saftig biff flambert ved bordet i en kraftig pepper- og cognacsaus.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Saté Bita</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 290</span>
+            </div>
+            <p class="menu-desc">Marinert biff på spyd i nøttesaus, servert med ris og grønnsaker.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Norske retter -->
+      <div class="menu-panel" data-panel="norske">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Kroas burger</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 220</span>
+            </div>
+            <p class="menu-desc">200 g saftig storfekjøtt med cheddar, sprø bacon, husets dressing og pommes frites.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Indrefilet av storfe</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 320</span>
+            </div>
+            <p class="menu-desc">Mør indrefilet, grillede grønnsaker og pepper- eller bearnaisesaus.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Pepperbiff</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 280</span>
+            </div>
+            <p class="menu-desc">Mør biff i klassisk peppersaus, servert med ris og grønnsaker.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Schnitzel</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 240</span>
+            </div>
+            <p class="menu-desc">Panert schnitzel med sitron, kapers og tilbehør.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>1/2 Kylling</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 195</span>
+            </div>
+            <p class="menu-desc">Sprø halv kylling med pommes frites og dipp.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Karbonade med løk</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 190</span>
+            </div>
+            <p class="menu-desc">Karbonade med stekt løk, brunsaus og kokte poteter.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Barnemeny -->
+      <div class="menu-panel" data-panel="barn">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Pommes frites</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 60</span>
+            </div>
+            <p class="menu-desc">Sprø pommes frites - klassikeren.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>1/4 Kylling med pommes frites</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 100</span>
+            </div>
+            <p class="menu-desc">Mør kylling med pommes frites - en favoritt for de små.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Hamburger med salat</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 100</span>
+            </div>
+            <p class="menu-desc">130 g saftig hamburger med friskt salat.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Dessert -->
+      <div class="menu-panel" data-panel="dessert">
+        <div class="menu-list">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Hjemmelaget karamellpudding</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 95</span>
+            </div>
+            <p class="menu-desc">Silkemyk karamellpudding med karamellsaus og krem.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Varm eplekake</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 95</span>
+            </div>
+            <p class="menu-desc">Varm eplekake med vaniljekrem - perfekt avslutning.</p>
+          </article>
+
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Sjokoladekake</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 95</span>
+            </div>
+            <p class="menu-desc">Saftig sjokoladekake med krem og friske bær.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Drikke -->
+      <div class="menu-panel" data-panel="drikke">
+        <div class="menu-list menu-list-two">
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Coca-Cola / Zero</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 45</span>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Sprite, Solo, Eplemost</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 45</span>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Farris / Imsdal</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 45</span>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Kaffe / Te</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 35</span>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Husets vin (glass)</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 99</span>
+            </div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-head">
+              <h3>Øl 0,4 l</h3>
+              <span class="menu-dots"></span>
+              <span class="menu-price">kr 99</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p class="menu-disclaimer reveal">Priser kan variere. Spør gjerne servitøren om dagens anbefalinger.</p>
+    </div>
+  </section>
+
+  <!-- ====== GALLERY STRIP ====== -->
+  <section class="gallery-strip" aria-label="Bilder av maten vår">
+    <div class="gallery-track">
+      <div class="gallery-item" style="background-image:url('images/food-chicken.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-salmon.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-stew.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-breakfast.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-fried-chicken.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-burger.svg')"></div>
+      <!-- duplicate for seamless loop -->
+      <div class="gallery-item" style="background-image:url('images/food-chicken.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-salmon.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-stew.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-breakfast.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-fried-chicken.svg')"></div>
+      <div class="gallery-item" style="background-image:url('images/food-burger.svg')"></div>
+    </div>
+  </section>
+
+  <!-- ====== CATERING ====== -->
+  <section class="catering" id="catering">
+    <div class="container">
+      <div class="catering-grid">
+        <div class="catering-text reveal">
+          <p class="eyebrow">Catering & selskap</p>
+          <h2>Vi tar oss av selskapet ditt.</h2>
+          <p class="lead">
+            Enten det er bursdag, konfirmasjon, jubileum eller et firmaarrangement -
+            Kroa lager mat som folk husker. Vi setter sammen koldtbord, varmretter
+            og fingermat tilpasset anledningen, og vi har eget selskapslokale for
+            inntil store og små selskap.
+          </p>
+          <ul class="catering-list">
+            <li><span>✓</span> Koldtbord og snittebrød</li>
+            <li><span>✓</span> Varmretter og buffeer</li>
+            <li><span>✓</span> Eget selskapslokale</li>
+            <li><span>✓</span> Tilpasset ditt budsjett</li>
+          </ul>
+          <a href="#kontakt" class="btn btn-primary">Be om tilbud</a>
+        </div>
+
+        <div class="catering-images">
+          <div class="catering-img catering-img-1 reveal">
+            <img src="images/catering-1.svg" alt="Koldtbord og snittebrød fra Kroa" />
+          </div>
+          <div class="catering-img catering-img-2 reveal">
+            <img src="images/catering-2.svg" alt="Festbord dekket av Kroa" />
+          </div>
+          <div class="catering-img catering-img-3 reveal">
+            <img src="images/event-room.svg" alt="Selskapslokale hos Kroa" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="about" id="om-oss">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <p class="eyebrow">Om oss</p>
+        <h2>To kulturer, ett kjøkken, full hjerteglød.</h2>
+        <p>
+          Kroa er en familiedrevet restaurant midt i Sarpsborg sentrum. Vi har
+          bygget stedet på en enkel idé: god mat trenger ikke være komplisert -
+          den trenger råvarer du kan stole på, hender som bryr seg, og et bord
+          du har lyst til å sitte lenge ved.
+        </p>
+        <p>
+          Menyen vår speiler den vi er. Tradisjonelle norske retter du kjenner
+          igjen fra barndommen, side om side med greske favoritter som
+          pepperstek flambert, souvlaki og stifado - laget akkurat slik vi gjør
+          det hjemme.
+        </p>
+        <p>
+          Vi gleder oss til å ta imot deg.
+        </p>
+      </div>
+
+      <div class="about-values">
+        <div class="about-value reveal">
+          <span class="about-value-num">01</span>
+          <h3>Kvalitet</h3>
+          <p>Vi velger råvarer vi tror på, og lager det meste fra bunnen av.</p>
+        </div>
+        <div class="about-value reveal">
+          <span class="about-value-num">02</span>
+          <h3>Tradisjon</h3>
+          <p>Klassiske oppskrifter fra norsk og gresk matkultur, kjærlig bevart.</p>
+        </div>
+        <div class="about-value reveal">
+          <span class="about-value-num">03</span>
+          <h3>Varme</h3>
+          <p>Vi behandler hver gjest som en venn vi har gledet oss til å se igjen.</p>
+        </div>
+        <div class="about-value reveal">
+          <span class="about-value-num">04</span>
+          <h3>Håndverk</h3>
+          <p>Mat tar tid. Vi tar oss tiden det krever for å gjøre det riktig.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== REVIEWS ====== -->
+  <section class="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow light">Gjestene våre sier</p>
+        <h2 class="light">4,8 stjerner på Google</h2>
+        <p class="section-sub light">Et lite utvalg av de hyggelige ordene gjestene våre har gitt oss.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Utrolig god mat!! Anbefaler nr. 8 pepperstek flambert, utrolig god
+            og med alt tilbehøret ble det en perfekt rett."
+          </p>
+          <span class="review-name">— Vanessa M.</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Veldig trivelig sted med fantastisk god mat. Bestilte 'Havets
+            luksus' med husets hvitvin. Helt topp! Kjempehyggelig betjening."
+          </p>
+          <span class="review-name">— Finn Magne R.</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Et meget flott spisested. Både servicen og maten holdt et
+            gjennomgående høyt nivå. Pepperbiff etter servitørens anbefaling -
+            utmerket valg."
+          </p>
+          <span class="review-name">— Patrick S.</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Veldig hyggelig atmosfære, god service, følte oss velkomne.
+            God mat - anbefales sterkt!"
+          </p>
+          <span class="review-name">— Sara A.</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== RESERVE / CONTACT ====== -->
+  <section class="contact" id="kontakt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Kontakt og bestilling</p>
+        <h2 id="bestill">Bestill bord eller be om tilbud</h2>
+        <p class="section-sub">Vi tar imot bordbestilling på telefon og via skjemaet under. For catering og selskap setter vi sammen et tilbud tilpasset deg.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <h3>Besøk oss</h3>
+            <p>St. Marie gate 76<br />1706 Sarpsborg</p>
+          </div>
+          <div class="contact-card">
+            <h3>Ring oss</h3>
+            <p><a href="tel:+4797268355">97 26 83 55</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>Åpningstider</h3>
+            <ul class="hours">
+              <li><span>Mandag</span><span>11:00 – 22:00</span></li>
+              <li><span>Tirsdag</span><span>11:00 – 22:00</span></li>
+              <li><span>Onsdag</span><span>11:00 – 22:00</span></li>
+              <li><span>Torsdag</span><span>11:00 – 22:00</span></li>
+              <li><span>Fredag</span><span>11:00 – 23:00</span></li>
+              <li><span>Lørdag</span><span>12:00 – 23:00</span></li>
+              <li><span>Søndag</span><span>13:00 – 21:00</span></li>
+            </ul>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=St.+Marie+gate+76+Sarpsborg" target="_blank" rel="noopener" class="contact-map-link">Vis i Google Maps →</a>
+        </div>
+
+        <form class="contact-form reveal" id="reserveForm" novalidate>
+          <div class="form-row">
+            <label>
+              <span>Navn</span>
+              <input type="text" name="name" required placeholder="Ditt navn" />
+            </label>
+            <label>
+              <span>Telefon</span>
+              <input type="tel" name="phone" required placeholder="Ditt telefonnummer" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Dato</span>
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              <span>Tid</span>
+              <input type="time" name="time" required />
+            </label>
+            <label>
+              <span>Antall</span>
+              <input type="number" name="guests" min="1" max="40" value="2" required />
+            </label>
+          </div>
+
+          <label class="form-full">
+            <span>Anledning / kommentar</span>
+            <textarea name="message" rows="4" placeholder="Bursdag, allergier, ønsker..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-block">Send forespørsel</button>
+          <p class="form-note">Vi svarer normalt innen et par timer i åpningstidene.</p>
+          <p class="form-success" id="formSuccess" hidden>Takk! Vi tar kontakt så snart vi kan.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col footer-brand">
+        <span class="logo">
+          <span class="logo-mark">K</span>
+          <span class="logo-text">Kroa<span class="logo-sub">Sarpsborg</span></span>
+        </span>
+        <p>Ekte smaker fra Norge og Middelhavet, midt i Sarpsborg sentrum.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigasjon</h4>
+        <ul>
+          <li><a href="#hjem">Hjem</a></li>
+          <li><a href="#meny">Meny</a></li>
+          <li><a href="#catering">Catering</a></li>
+          <li><a href="#om-oss">Om oss</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>St. Marie gate 76</li>
+          <li>1706 Sarpsborg</li>
+          <li><a href="tel:+4797268355">97 26 83 55</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Åpningstider</h4>
+        <ul>
+          <li>Man-Tor 11-22</li>
+          <li>Fre 11-23</li>
+          <li>Lør 12-23</li>
+          <li>Søn 13-21</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <span>© <span id="year"></span> Kroa Sarpsborg • Org.nr 935 904 021</span>
+      <span>St. Marie gate 76, 1706 Sarpsborg</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

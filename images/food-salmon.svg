@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#f0e8d0"/>
+      <stop offset="100%" stop-color="#b89a6a"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="225" rx="220" ry="180" fill="#fff"/>
+  <!-- Salmon -->
+  <path d="M 180 220 Q 280 180 380 230 Q 350 280 220 270 Z" fill="#e89071"/>
+  <path d="M 200 230 Q 280 200 360 235 Q 340 265 230 260 Z" fill="#f0a482"/>
+  <g stroke="#c97050" stroke-width="2" fill="none">
+    <path d="M 210 235 Q 280 220 350 240"/>
+    <path d="M 215 250 Q 285 240 345 255"/>
+  </g>
+  <!-- Cucumber slices -->
+  <g fill="#7fb86a">
+    <circle cx="440" cy="170" r="22"/>
+    <circle cx="470" cy="200" r="22"/>
+    <circle cx="445" cy="225" r="22"/>
+    <circle cx="475" cy="255" r="22"/>
+  </g>
+  <g fill="#9ccc8a">
+    <circle cx="440" cy="170" r="14"/>
+    <circle cx="470" cy="200" r="14"/>
+    <circle cx="445" cy="225" r="14"/>
+    <circle cx="475" cy="255" r="14"/>
+  </g>
+  <!-- Potatoes -->
+  <g fill="#f0d68a">
+    <ellipse cx="160" cy="180" rx="28" ry="22"/>
+    <ellipse cx="135" cy="220" rx="28" ry="22"/>
+  </g>
+</svg>

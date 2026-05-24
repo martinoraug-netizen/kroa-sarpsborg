@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#f4ecd8"/>
+      <stop offset="100%" stop-color="#c9b585"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="225" rx="220" ry="180" fill="#fff" opacity=".95"/>
+  <ellipse cx="300" cy="225" rx="200" ry="160" fill="#fff"/>
+  <!-- Chicken -->
+  <ellipse cx="280" cy="260" rx="90" ry="40" fill="#8b5a2b"/>
+  <ellipse cx="290" cy="250" rx="75" ry="32" fill="#a06a3a"/>
+  <!-- Rice -->
+  <circle cx="180" cy="200" r="55" fill="#f7eed8"/>
+  <g fill="#f0e2c4">
+    <circle cx="160" cy="180" r="6"/><circle cx="180" cy="200" r="6"/><circle cx="200" cy="190" r="6"/>
+    <circle cx="170" cy="220" r="6"/><circle cx="200" cy="215" r="6"/>
+  </g>
+  <!-- Broccoli -->
+  <g fill="#3a6a2a">
+    <circle cx="420" cy="180" r="14"/><circle cx="440" cy="170" r="12"/><circle cx="430" cy="195" r="14"/>
+    <circle cx="455" cy="185" r="10"/>
+  </g>
+  <!-- Carrots -->
+  <g fill="#d4742a">
+    <rect x="395" y="220" width="50" height="10" rx="5"/>
+    <rect x="400" y="240" width="55" height="10" rx="5"/>
+  </g>
+</svg>

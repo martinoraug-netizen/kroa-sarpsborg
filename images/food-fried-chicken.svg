@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice">
+  <defs><radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#f4ecd8"/><stop offset="100%" stop-color="#c9b585"/></radialGradient></defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="225" rx="220" ry="180" fill="#fff"/>
+  <!-- Fried chicken -->
+  <ellipse cx="220" cy="240" rx="65" ry="55" fill="#7a3a18"/>
+  <ellipse cx="220" cy="235" rx="55" ry="45" fill="#a05a28"/>
+  <g fill="#5a2410" opacity=".6">
+    <circle cx="200" cy="225" r="3"/><circle cx="220" cy="220" r="3"/><circle cx="240" cy="230" r="3"/>
+    <circle cx="210" cy="245" r="3"/><circle cx="235" cy="250" r="3"/>
+  </g>
+  <!-- Fries -->
+  <g fill="#e8a83a">
+    <rect x="320" y="170" width="14" height="120" rx="2" transform="rotate(15 327 230)"/>
+    <rect x="345" y="165" width="14" height="125" rx="2" transform="rotate(8 352 227)"/>
+    <rect x="375" y="175" width="14" height="115" rx="2" transform="rotate(-5 382 232)"/>
+    <rect x="405" y="170" width="14" height="120" rx="2" transform="rotate(12 412 230)"/>
+    <rect x="430" y="180" width="14" height="110" rx="2" transform="rotate(-8 437 235)"/>
+    <rect x="460" y="170" width="14" height="120" rx="2" transform="rotate(5 467 230)"/>
+    <rect x="335" y="200" width="14" height="100" rx="2" transform="rotate(-12 342 250)"/>
+    <rect x="395" y="210" width="14" height="95" rx="2" transform="rotate(20 402 257)"/>
+    <rect x="445" y="200" width="14" height="100" rx="2" transform="rotate(-15 452 250)"/>
+  </g>
+</svg>
